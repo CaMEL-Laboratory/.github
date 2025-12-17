@@ -17,8 +17,8 @@ Welcome to the **CaMEL** Laboratory. We focus on the intersection of advanced co
 * [Sensor-Drivers] - Universal drivers for laboratory-grade sensors.
 
 ### 👥 Our Team
-* **Director**: [Your Name]
-* **Contact**: your-email@university.edu
+* **Director**: Eric C
+* **Contact**: Ericcaowl@gmail.com
 * **Location**: Room XXX, Engineering Building
 
 ---
